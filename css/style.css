@@ -1,2 +1,460 @@
 
 /* Satia Labs Website Stylesheet */
+
+/* ==========================================
+   SATIA LABS SDN BHD
+   Premium Maroon Website Theme
+========================================== */
+
+/* 1. COLOUR PALETTE */
+
+:root {
+  --navy: #4A101F;
+  --green: #800F2F;
+  --light-green: #F3E3E6;
+  --cream: #FAF6F1;
+  --white: #FFFFFF;
+  --text: #30252A;
+  --muted: #75666B;
+  --gold: #C5A46D;
+}
+
+/* 2. GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 3. NAVIGATION BAR */
+
+.navbar {
+  width: 100%;
+  min-height: 78px;
+  background-color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  box-shadow: 0 3px 15px rgba(74,16,31,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: var(--navy);
+  letter-spacing: 1.5px;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--green);
+}
+
+/* 4. HERO SECTION */
+
+.hero {
+  min-height: 560px;
+  padding: 90px 8%;
+  background: linear-gradient(
+    135deg,
+    #F3E3E6,
+    #FAF6F1
+  );
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.15;
+  color: var(--navy);
+  margin-bottom: 22px;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+/* 5. BUTTONS */
+
+.btn {
+  display: inline-block;
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--green);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--navy);
+  color: var(--navy);
+  padding: 12px 27px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+/* 6. GENERAL SECTIONS */
+
+.section {
+  padding: 80px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: auto;
+}
+
+/* 7. CARDS */
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #F0E4E6;
+  box-shadow: 0 5px 20px rgba(74,16,31,0.06);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(74,16,31,0.12);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+/* 8. ABOUT SECTION */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-content img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* 9. PRODUCTS SECTION */
+
+.product-card {
+  background-color: var(--white);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(74,16,31,0.07);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 25px;
+}
+
+.product-info h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.product-info p {
+  color: var(--muted);
+}
+
+/* 10. TECHNICAL / DATA SECTION */
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+}
+
+th,
+td {
+  padding: 16px;
+  border: 1px solid #E9DADD;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+tr:nth-child(even) {
+  background-color: var(--light-green);
+}
+
+/* 11. GALLERY SECTION */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+/* 12. CONTACT FORM */
+
+.contact-form {
+  max-width: 650px;
+  margin: auto;
+  background-color: var(--white);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(74,16,31,0.07);
+}
+
+.contact-form label {
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0 20px;
+  border: 1px solid #E2CDD2;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--green);
+}
+
+.contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* 13. FOOTER */
+
+.footer {
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 45px 8%;
+  text-align: center;
+}
+
+.footer h3 {
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #E9DADD;
+  font-size: 14px;
+}
+
+/* 14. EXTRA DESIGN ELEMENTS */
+
+.highlight {
+  color: var(--green);
+  font-weight: bold;
+}
+
+.divider {
+  width: 65px;
+  height: 4px;
+  background-color: var(--gold);
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--light-green);
+  color: var(--navy);
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* 15. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px 5%;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 6%;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section {
+    padding: 60px 6%;
+  }
+
+  .section-title h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+}
