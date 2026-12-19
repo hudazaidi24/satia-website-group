@@ -1,4 +1,3 @@
-
 /* =================================
    SATIA LABS SDN BHD
    Main Website Stylesheet
@@ -117,8 +116,36 @@ header {
     color: var(--white);
 }
 
+.hero-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
 .hero-content {
+    flex: 1;
+    min-width: 300px;
     max-width: 750px;
+}
+
+.hero-right {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-logo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
 .hero-subtitle {
@@ -448,6 +475,19 @@ header {
 
     .cards {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-logo {
+        width: 200px;
+        height: 200px;
     }
 }
 
