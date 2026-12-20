@@ -105,30 +105,56 @@
     </section>
 
     <!-- Product 2 -->
-    <section class="section">
-        <div class="section-heading">
+    <section class="section product-section" style="position: relative; overflow: hidden; padding: 90px 20px 100px; background: radial-gradient(circle at 80% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-image: radial-gradient(rgba(92, 26, 40, 0.08) 1.2px, transparent 1.2px), radial-gradient(circle at 80% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-size: 24px 24px, 100% 100%;">
+
+        <!-- Watermark Teks Besar di Belakang -->
+        <div aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-6deg); font-size: clamp(60px, 12vw, 170px); font-weight: 800; letter-spacing: 0.14em; color: rgba(92, 26, 40, 0.045); white-space: nowrap; pointer-events: none; z-index: 0; user-select: none;">
+            SATIA LABS
+        </div>
+
+        <!-- Soft Glow Kabur (Sudut Kanan Bawah & Kiri Atas) -->
+        <div aria-hidden="true" style="position: absolute; bottom: -80px; right: -60px; width: 320px; height: 320px; background: rgba(212, 165, 116, 0.18); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
+        <div aria-hidden="true" style="position: absolute; top: -60px; left: -40px; width: 300px; height: 300px; background: rgba(120, 34, 54, 0.12); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
+
+        <!-- Tajuk Tengah -->
+        <div class="section-heading" style="position: relative; z-index: 2;">
             <p class="hero-subtitle">PRODUCT 02</p>
             <h2>Plant-Based Recovery Shake</h2>
         </div>
 
-        <div class="about-content">
-            <p>
-                Our Plant-Based Recovery Shake is a ready-to-drink
-                beverage concept developed to provide a convenient
-                plant-based nutrition option.
-            </p>
+        <!-- Wrapper Kad Teks Tengah + Dua Visual Kiri & Kanan -->
+        <div style="position: relative; max-width: 680px; margin: 0 auto; z-index: 2;">
 
-            <p><strong>Key Features:</strong></p>
-            <ul>
-                <li>Plant-based beverage formulation.</li>
-                <li>Ready-to-drink convenience.</li>
-                <li>Designed for consumers seeking alternatives to dairy-based drinks.</li>
-                <li>Uses food technology approaches for product stability.</li>
-            </ul>
+            <!-- Visual Kiri: Alatan Gym & Botol -->
+            <img src="images/gym-gear.png"
+                 alt="Satia Labs Recovery Shake with Fitness Gear"
+                 style="position: absolute; left: -340px; bottom: -40px; width: 340px; height: auto; z-index: 1; pointer-events: none; filter: drop-shadow(0 16px 24px rgba(0,0,0,0.16));">
 
-            <p><strong>Target Customers:</strong> Active individuals,
-            fitness enthusiasts and consumers interested in plant-based options.</p>
+            <!-- Kad Teks Tengah -->
+            <div class="about-content" style="margin: 0; text-align: left; padding: 40px 44px; border-radius: 16px; background: #ffffff; box-shadow: 0 8px 28px rgba(0,0,0,0.06); position: relative; z-index: 2;">
+                <p>
+                    Our Plant-Based Recovery Shake is a ready-to-drink beverage concept
+                    developed to provide a convenient plant-based nutrition option.
+                </p>
+
+                <p style="margin-top: 16px;"><strong>Key Features:</strong></p>
+                <ul style="margin: 10px 0 16px 20px; line-height: 1.8;">
+                    <li>Plant-based beverage formulation.</li>
+                    <li>Ready-to-drink convenience.</li>
+                    <li>Designed for consumers seeking alternatives to dairy-based drinks.</li>
+                    <li>Uses food technology approaches for product stability.</li>
+                </ul>
+
+                <p><strong>Target Customers:</strong> Active individuals, fitness enthusiasts
+                and consumers interested in plant-based options.</p>
+            </div>
+
+            <!-- Visual Kanan: Botol Coklat Gelap Anti-Gravity Splash (Bertindih Sikit Tepi Kad) -->
+            <img src="images/shake-coklat.png"
+                 alt="Satia Labs Dark Chocolate Plant-Based Recovery Shake"
+                 style="position: absolute; right: -210px; top: 50%; transform: translateY(-50%); width: 310px; height: auto; z-index: 3; pointer-events: none; filter: drop-shadow(0 16px 24px rgba(0,0,0,0.2));">
         </div>
+
     </section>
 
     <!-- Service 3 -->
