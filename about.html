@@ -1,190 +1,255 @@
-<!-- About Us page - Satia Labs -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Satia Labs Sdn Bhd</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Satia Labs Sdn Bhd</title>
+  <style>
+    :root {
+      --burgundy: #4A0E17;
+      --burgundy-light: #6B1A26;
+      --cream: #F6F1E9;
+      --surface: #FFFFFF;
+      --text: #2A1E20;
+      --muted: #66585A;
+      --border: #E2D8CE;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Navigation */
+    header {
+      background-color: var(--burgundy);
+      color: var(--cream);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-decoration: none;
+      color: var(--cream);
+    }
+    nav a {
+      color: var(--cream);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.95rem;
+      opacity: 0.9;
+      transition: opacity 0.2s;
+    }
+    nav a:hover, nav a.active { opacity: 1; text-decoration: underline; text-underline-offset: 6px; }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-light) 100%);
+      color: var(--cream);
+      text-align: center;
+      padding: 4rem 5%;
+    }
+    .hero p.tagline {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+      margin-bottom: 0.5rem;
+    }
+    .hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.75rem; }
+    .hero p.subtitle { max-width: 680px; margin: 0 auto; opacity: 0.92; }
+
+    /* Container */
+    .container { max-width: 1140px; margin: 0 auto; padding: 3.5rem 5%; }
+
+    /* Company Background Split */
+    .split {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+    .split img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(74, 14, 23, 0.14);
+      object-fit: cover;
+    }
+    .section-label {
+      color: var(--burgundy);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+    h2 { color: var(--burgundy); font-size: 1.9rem; margin-bottom: 1rem; }
+    .split p { color: var(--muted); margin-bottom: 1rem; }
+
+    /* Vision, Mission & Objectives */
+    .vmo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--burgundy);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+    .card h3 { color: var(--burgundy); margin-bottom: 0.75rem; font-size: 1.25rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul, .card ol { padding-left: 1.2rem; }
+    .card li { margin-bottom: 0.6rem; }
+
+    /* Team Section */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .team-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      text-align: center;
+    }
+    .avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--burgundy);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 auto 1rem;
+    }
+    .team-card h4 { color: var(--burgundy); font-size: 1.15rem; margin-bottom: 0.25rem; }
+    .team-card span { font-size: 0.85rem; font-weight: 600; color: var(--burgundy-light); display: block; margin-bottom: 0.5rem; }
+    .team-card p { font-size: 0.9rem; color: var(--muted); }
+
+    footer {
+      background: var(--burgundy);
+      color: var(--cream);
+      text-align: center;
+      padding: 1.5rem 5%;
+      font-size: 0.88rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .split { grid-template-columns: 1fr; }
+      nav a { margin-left: 0; margin-right: 1rem; }
+    }
+  </style>
 </head>
-
 <body>
+  <header>
+    <a href="index.html" class="brand">SATIA</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="products.html">Products</a>
+      <a href="technical.html">Technical Data</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">SATIA LABS</a>
+  <section class="hero">
+    <p class="tagline">Engineered to Stay Full</p>
+    <h1>About Satia Labs Sdn Bhd</h1>
+    <p class="subtitle">Bridging food technology and clean-label nutrition to create low-sugar, high-satiety, plant-based sports foods for active communities.</p>
+  </section>
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About Us</a></li>
-                <li><a href="products.html">Products & Services</a></li>
-                <li><a href="technical.html">Technical Data</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Page Heading -->
-    <section class="hero">
-        <div class="hero-content">
-            <p class="hero-subtitle">GET TO KNOW US</p>
-            <h1>About Satia Labs</h1>
-            <p>
-                Discover our company, our purpose and our commitment
-                to innovative sports nutrition solutions.
-            </p>
-        </div>
+  <main class="container">
+    <!-- Company Background -->
+    <section class="split">
+      <div>
+        <div class="section-label">Company Background</div>
+        <h2>Solving Real Gaps in Sports Nutrition</h2>
+        <p>Many commercial sports nutrition products rely heavily on refined simple sugars and dairy-based ingredients, leading to rapid insulin spikes (sugar crashes), poor satiety during endurance activities, and digestive discomfort for lactose-intolerant or plant-based athletes.</p>
+        <p>Founded with a food-science-first approach, <strong>Satia Labs Sdn Bhd</strong> develops, manufactures, and supplies low-sugar, high-satiety, plant-based functional foods and ready-to-drink (RTD) recovery solutions—while also offering B2B food formulation and food safety consultancy for emerging F&amp;B brands and SMEs.</p>
+      </div>
+      <div>
+        <img src="images/satia-lab.jpg" alt="Satia Labs food science researchers testing protein bar formulations" />
+      </div>
     </section>
 
-    <!-- Company Introduction -->
-    <section class="section">
-        <div class="section-heading">
-            <p class="hero-subtitle">WHO WE ARE</p>
-            <h2>About Our Company</h2>
-        </div>
+    <!-- Vision, Mission & Objectives -->
+    <section class="vmo-grid">
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>To redefine everyday sports nutrition by proving that minimally processed, whole-food ingredients—enhanced through smart food technology—can deliver superior athletic performance for active communities.</p>
+      </div>
 
-        <div class="about-content">
-            <p>
-                Satia Labs Sdn Bhd is a food innovation company
-                focused on the development and production of
-                functional sports nutrition products.
-            </p>
+      <div class="card">
+        <h3>Our Mission</h3>
+        <ol>
+          <li><strong>Innovate with Clean Ingredients:</strong> Formulate high-satiety protein bars using unrefined whole foods, natural binders, and low-temperature processing to preserve nutrients and prevent sugar crashes.</li>
+          <li><strong>Advance Natural Recovery:</strong> Develop additive-free, plant-based RTD recovery shakes using innovative natural stabilization techniques.</li>
+          <li><strong>Empower Clean-Label SMEs:</strong> Assist local food entrepreneurs and student innovators in reformulating products to reduce ultra-processed additives while maintaining food safety and shelf life.</li>
+        </ol>
+      </div>
 
-            <p>
-                Our product development focuses on high-satiety
-                protein bars and plant-based ready-to-drink
-                recovery shakes. We also provide food formulation
-                and food safety consultancy services to support
-                food businesses.
-            </p>
-
-            <p>
-                Through food science and technology, we aim to
-                create convenient food solutions using carefully
-                selected ingredients.
-            </p>
-        </div>
+      <div class="card">
+        <h3>Company Objectives</h3>
+        <ul>
+          <li>Deliver sustained energy release through balanced macronutrient and high-fiber formulations.</li>
+          <li>Provide lactose-free, gut-friendly recovery options tailored for endurance athletes and health-conscious consumers.</li>
+          <li>Support F&amp;B startups and sports clubs with evidence-based formulation, shelf-life, and food safety consultancy.</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Problem Statement -->
-    <section class="section product-section">
-        <div class="section-heading">
-            <p class="hero-subtitle">THE CHALLENGE</p>
-            <h2>Why Satia Labs?</h2>
-            <p>
-                Modern consumers have different nutritional needs
-                and expectations. However, developing convenient
-                sports nutrition products can involve several challenges.
-            </p>
+    <!-- Founding Team -->
+    <section>
+      <div class="section-label">Our Team</div>
+      <h2>Meet the People Behind Satia Labs</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="avatar">D</div>
+          <h4>Dayana</h4>
+          <span>Member 1 – Company &amp; Content</span>
+          <p>About Us page, company background, Vision/Mission structure, and product gallery curation.</p>
         </div>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Ingredient Choices</h3>
-                <p>
-                    Consumers increasingly look for products with
-                    ingredients that match their dietary preferences.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Product Convenience</h3>
-                <p>
-                    Active individuals need convenient food and
-                    beverage options that fit their daily routines.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Food Development</h3>
-                <p>
-                    Food businesses may require technical support
-                    in formulation, food safety and shelf-life development.
-                </p>
-            </div>
+        <div class="team-card">
+          <div class="avatar">H</div>
+          <h4>Huda</h4>
+          <span>Member 2 – Products &amp; Technical</span>
+          <p>Product portfolio development, nutritional data, and food-processing technical component.</p>
         </div>
+        <div class="team-card">
+          <div class="avatar">W</div>
+          <h4>Waji</h4>
+          <span>Member 3 – Web Development</span>
+          <p>Home page, shared layout/navigation, responsive design, interactive features, and Netlify deployment.</p>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Vision and Mission -->
-    <section class="section">
-        <div class="section-heading">
-            <p class="hero-subtitle">OUR DIRECTION</p>
-            <h2>Vision & Mission</h2>
-        </div>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Our Vision</h3>
-                <p>
-                    To redefine everyday sports nutrition through
-                    minimally processed whole-food ingredients
-                    enhanced by smart food technology.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Our Mission</h3>
-                <p>
-                    To develop high-satiety protein bars using
-                    carefully selected ingredients.
-                </p>
-                <p>
-                    To create plant-based ready-to-drink shakes
-                    using innovative food technology.
-                </p>
-                <p>
-                    To empower food businesses through formulation,
-                    food safety and shelf-life support.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Target Customers -->
-    <section class="section product-section">
-        <div class="section-heading">
-            <p class="hero-subtitle">WHO WE SERVE</p>
-            <h2>Our Target Customers</h2>
-        </div>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Endurance Athletes</h3>
-                <p>
-                    Individuals involved in running, cycling
-                    and other endurance activities.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Fitness Enthusiasts</h3>
-                <p>
-                    Gym-goers and active individuals interested
-                    in convenient sports nutrition.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Food Businesses</h3>
-                <p>
-                    Food startups, SMEs and wellness brands
-                    seeking product development and technical support.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <h3>SATIA LABS SDN BHD</h3>
-        <p>Engineered to Stay Full.</p>
-        <p>&copy; 2026 Satia Labs Sdn Bhd. All Rights Reserved.</p>
-    </footer>
-
-    <script src="js/script.js"></script>
-
+  <footer>
+    &copy; 2026 Satia Labs Sdn Bhd — Engineered to Stay Full.
+  </footer>
 </body>
 </html>
