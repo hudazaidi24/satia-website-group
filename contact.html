@@ -1,122 +1,464 @@
-<!-- Contact page - Satia Labs -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Satia Labs</title>
+    <title>Contact Us | Satia Labs Sdn Bhd</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, #4A101F, #800F2F);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .contact-hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .contact-hero p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .contact-main {
+            padding: 65px 20px;
+            background: #FAF6F1;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-heading h2 {
+            color: #4A101F;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .contact-heading p {
+            color: #75666B;
+            line-height: 1.7;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .contact-info,
+        .contact-form-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .contact-info h3,
+        .contact-form-box h3 {
+            color: #4A101F;
+            margin-bottom: 22px;
+            font-size: 23px;
+        }
+
+        .contact-item {
+            margin-bottom: 23px;
+            line-height: 1.7;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: #800F2F;
+            margin-bottom: 5px;
+        }
+
+        .contact-item a {
+            color: #30252A;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            color: #800F2F;
+            text-decoration: underline;
+        }
+
+        .team-contact {
+            border-top: 1px solid #eee;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .team-contact h4 {
+            color: #4A101F;
+            margin-bottom: 15px;
+        }
+
+        .team-member {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .team-member strong {
+            color: #30252A;
+        }
+
+        .team-member a {
+            color: #800F2F;
+            text-decoration: none;
+        }
+
+        .contact-form-box label {
+            display: block;
+            margin-bottom: 7px;
+            color: #30252A;
+            font-weight: 600;
+        }
+
+        .contact-form-box input,
+        .contact-form-box select,
+        .contact-form-box textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+
+        .contact-form-box input:focus,
+        .contact-form-box select:focus,
+        .contact-form-box textarea:focus {
+            outline: none;
+            border-color: #800F2F;
+        }
+
+        .contact-form-box textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-submit {
+            background: #800F2F;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 7px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .contact-submit:hover {
+            background: #4A101F;
+        }
+
+        #formResponse {
+            margin-top: 15px;
+            color: #287344;
+            font-weight: 600;
+        }
+
+        .contact-bottom {
+            text-align: center;
+            padding: 45px 20px;
+            background: white;
+        }
+
+        .contact-bottom h2 {
+            color: #4A101F;
+            margin-bottom: 12px;
+        }
+
+        .contact-bottom p {
+            color: #75666B;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-hero h1 {
+                font-size: 32px;
+            }
+
+            .contact-main {
+                padding: 40px 15px;
+            }
+
+            .contact-info,
+            .contact-form-box {
+                padding: 22px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
     <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">SATIA LABS</a>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">SATIA LABS</div>
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="products.html">Products & Services</a></li>
-                <li><a href="technical.html">Technical Data</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
-        </nav>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products & Services</a>
+                <a href="technical.html">Technical Data</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-content">
-            <p class="hero-subtitle">GET IN TOUCH</p>
-            <h1>Contact Us</h1>
-            <p>
-                Have questions about our products or services?
-                Connect with the Satia Labs team.
-            </p>
-        </div>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <h1>Get in Touch With Us</h1>
+
+        <p>
+            Have questions about our products, services or food
+            formulation solutions? The Satia Labs team would be
+            happy to hear from you.
+        </p>
     </section>
 
-    <!-- Contact Information -->
-    <section class="section">
-        <div class="section-heading">
-            <p class="hero-subtitle">LET'S CONNECT</p>
-            <h2>We Would Love to Hear From You</h2>
-            <p>
-                Whether you are interested in our sports nutrition
-                products or food formulation services, feel free
-                to contact us.
-            </p>
+
+    <!-- Contact Information and Form -->
+    <section class="contact-main">
+
+        <div class="contact-container">
+
+            <div class="contact-heading">
+                <h2>Contact Satia Labs</h2>
+
+                <p>
+                    We welcome enquiries, collaborations and
+                    opportunities related to sports nutrition,
+                    plant-based food products and food technology.
+                </p>
+            </div>
+
+
+            <div class="contact-layout">
+
+                <!-- Company Contact Information -->
+                <div class="contact-info">
+
+                    <h3>Contact Information</h3>
+
+                    <div class="contact-item">
+                        <strong>Company Name</strong>
+                        Satia Labs Sdn Bhd
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Company Tagline</strong>
+                        Engineered to Stay Full.
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Contact Person</strong>
+                        Nurul Huda
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Email Address</strong>
+
+                        <a href="mailto:nrlhudazdi@gmail.com">
+                            nrlhudazdi@gmail.com
+                        </a>
+                    </div>
+
+
+                    <!-- Team Contact -->
+                    <div class="team-contact">
+
+                        <h4>Contact Our Team</h4>
+
+                        <div class="team-member">
+                            <strong>Nurul Huda</strong>
+
+                            <a href="tel:+60102430211">
+                                010-243 0211
+                            </a>
+                        </div>
+
+                        <div class="team-member">
+                            <strong>Waji</strong>
+
+                            <a href="tel:+60134665875">
+                                013-466 5875
+                            </a>
+                        </div>
+
+                        <div class="team-member">
+                            <strong>Dayana</strong>
+
+                            <a href="tel:+60195252506">
+                                019-525 2506
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Enquiry Form -->
+                <div class="contact-form-box">
+
+                    <h3>Send Us a Message</h3>
+
+                    <p>
+                        Fill in the form below to share your
+                        questions or enquiries with our team.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+
+                        <label for="subject">Enquiry Type</label>
+
+                        <select id="subject" name="subject" required>
+
+                            <option value="">Select an enquiry type</option>
+
+                            <option value="Product Enquiry">
+                                Product Enquiry
+                            </option>
+
+                            <option value="Plant-Based Recovery Shake">
+                                Plant-Based Recovery Shake
+                            </option>
+
+                            <option value="Protein Bar">
+                                Protein Bar
+                            </option>
+
+                            <option value="Food Formulation Consultancy">
+                                Food Formulation Consultancy
+                            </option>
+
+                            <option value="Business Collaboration">
+                                Business Collaboration
+                            </option>
+
+                            <option value="Other Enquiry">
+                                Other Enquiry
+                            </option>
+
+                        </select>
+
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+
+                        <button type="submit" class="contact-submit">
+                            Submit Enquiry
+                        </button>
+
+                        <p id="formResponse"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="cards">
-            <div class="card">
-                <h3>Company</h3>
-                <p>Satia Labs Sdn Bhd</p>
-            </div>
-
-            <div class="card">
-                <h3>Our Business</h3>
-                <p>Sports Nutrition & Food Technology</p>
-            </div>
-
-            <div class="card">
-                <h3>Our Tagline</h3>
-                <p>Engineered to Stay Full.</p>
-            </div>
-        </div>
     </section>
 
-    <!-- Contact Form -->
-    <section class="section product-section">
-        <div class="section-heading">
-            <p class="hero-subtitle">SEND US A MESSAGE</p>
-            <h2>Contact Form</h2>
-            <p>
-                Complete the form below to share your enquiry
-                with our team.
-            </p>
-        </div>
 
-        <form class="contact-form" id="contactForm">
+    <!-- Closing Section -->
+    <section class="contact-bottom">
 
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your name" required>
+        <h2>Let's Connect and Grow Together</h2>
 
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
+        <p>
+            At Satia Labs, we are committed to developing
+            innovative food solutions for active lifestyles.
+            We look forward to connecting with you.
+        </p>
 
-            <label for="subject">Subject</label>
-            <select id="subject" name="subject" required>
-                <option value="">Select an enquiry type</option>
-                <option value="Product Enquiry">Product Enquiry</option>
-                <option value="Consultancy Service">Consultancy Service</option>
-                <option value="Collaboration">Collaboration</option>
-                <option value="Other">Other</option>
-            </select>
-
-            <label for="message">Your Message</label>
-            <textarea id="message" name="message" rows="5"
-                      placeholder="Write your message here..."
-                      required></textarea>
-
-            <button type="submit" class="btn">Submit Message</button>
-
-            <p id="formResponse" aria-live="polite"></p>
-
-        </form>
     </section>
+
 
     <!-- Footer -->
     <footer class="footer">
-        <h3>SATIA LABS SDN BHD</h3>
-        <p>Engineered to Stay Full.</p>
-        <p>&copy; 2026 Satia Labs Sdn Bhd. All Rights Reserved.</p>
+
+        <div class="container">
+
+            <h3>SATIA LABS</h3>
+
+            <p>Engineered to Stay Full.</p>
+
+            <p>
+                Developing innovative plant-based sports nutrition
+                and food technology solutions.
+            </p>
+
+            <p>
+                &copy; <span class="current-year"></span>
+                Satia Labs Sdn Bhd. All Rights Reserved.
+            </p>
+
+        </div>
+
     </footer>
+
 
     <script src="js/script.js"></script>
 
