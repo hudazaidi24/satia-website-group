@@ -53,7 +53,16 @@
     </section>
 
     <!-- Product 1 -->
-    <section class="section product-section" style="position: relative; overflow: hidden; padding: 90px 20px 100px;">
+    <section class="section product-section" style="position: relative; overflow: hidden; padding: 90px 20px 100px; background: radial-gradient(circle at 20% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-image: radial-gradient(rgba(92, 26, 40, 0.08) 1.2px, transparent 1.2px), radial-gradient(circle at 20% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-size: 24px 24px, 100% 100%;">
+
+        <!-- Watermark Teks Besar di Belakang -->
+        <div aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-6deg); font-size: clamp(60px, 12vw, 170px); font-weight: 800; letter-spacing: 0.14em; color: rgba(92, 26, 40, 0.045); white-space: nowrap; pointer-events: none; z-index: 0; user-select: none;">
+            SATIA LABS
+        </div>
+
+        <!-- Soft Glow Kabur (Sudut Kiri Bawah & Kanan Atas) -->
+        <div aria-hidden="true" style="position: absolute; bottom: -80px; left: -60px; width: 320px; height: 320px; background: rgba(212, 165, 116, 0.18); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
+        <div aria-hidden="true" style="position: absolute; top: -60px; right: -40px; width: 300px; height: 300px; background: rgba(120, 34, 54, 0.12); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
         
         <!-- Gambar Tangan (Kiri Atas - Tak Tindih Teks & Tepi Lembut) -->
         <img src="images/bar-tangan.png"
