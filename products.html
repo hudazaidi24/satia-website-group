@@ -158,31 +158,46 @@
     </section>
 
     <!-- Service 3 -->
-    <section class="section product-section">
-        <div class="section-heading">
+    <section class="section product-section" style="position: relative; overflow: hidden; padding: 90px 20px 100px; background: radial-gradient(circle at 20% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-image: radial-gradient(rgba(92, 26, 40, 0.08) 1.2px, transparent 1.2px), radial-gradient(circle at 20% 20%, #f5dde2 0%, #f7ebee 45%, #efe0e4 100%); background-size: 24px 24px, 100% 100%;">
+
+        <!-- Watermark Teks Besar di Belakang -->
+        <div aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-6deg); font-size: clamp(60px, 12vw, 170px); font-weight: 800; letter-spacing: 0.14em; color: rgba(92, 26, 40, 0.045); white-space: nowrap; pointer-events: none; z-index: 0; user-select: none;">
+            SATIA LABS
+        </div>
+
+        <!-- Soft Glow Kabur (Sudut Kiri Bawah & Kanan Atas) -->
+        <div aria-hidden="true" style="position: absolute; bottom: -80px; left: -60px; width: 320px; height: 320px; background: rgba(212, 165, 116, 0.18); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
+        <div aria-hidden="true" style="position: absolute; top: -60px; right: -40px; width: 300px; height: 300px; background: rgba(120, 34, 54, 0.12); filter: blur(80px); border-radius: 50%; pointer-events: none; z-index: 0;"></div>
+
+        <!-- Tajuk Tengah -->
+        <div class="section-heading" style="position: relative; z-index: 2;">
             <p class="hero-subtitle">SERVICE 03</p>
             <h2>Sports Nutrition & Formulation Consultancy</h2>
         </div>
 
-        <div class="about-content">
-            <p>
-                Satia Labs also provides technical consultancy
-                services to food startups, small businesses and
-                brands interested in developing food products.
-            </p>
+        <!-- Kad Teks Tengah -->
+        <div style="position: relative; max-width: 600px; margin: 0 auto; z-index: 2;">
+            <div class="about-content" style="margin: 0; text-align: left; padding: 40px 44px; border-radius: 16px; background: #ffffff; box-shadow: 0 8px 28px rgba(0,0,0,0.06);">
+                <p>
+                    Satia Labs also provides technical consultancy
+                    services to food startups, small businesses and
+                    brands interested in developing food products.
+                </p>
 
-            <p><strong>Our Services Include:</strong></p>
-            <ul>
-                <li>Food product formulation and development.</li>
-                <li>Ingredient selection and evaluation.</li>
-                <li>Food safety guidance.</li>
-                <li>Shelf-life development support.</li>
-                <li>Food technology and product improvement advice.</li>
-            </ul>
+                <p style="margin-top: 16px;"><strong>Our Services Include:</strong></p>
+                <ul style="margin: 10px 0 16px 20px; line-height: 1.8;">
+                    <li>Food product formulation and development.</li>
+                    <li>Ingredient selection and evaluation.</li>
+                    <li>Food safety guidance.</li>
+                    <li>Shelf-life development support.</li>
+                    <li>Food technology and product improvement advice.</li>
+                </ul>
 
-            <p><strong>Target Customers:</strong> Food and beverage
-            startups, SMEs, wellness brands and sports nutrition businesses.</p>
+                <p><strong>Target Customers:</strong> Food and beverage
+                startups, SMEs, wellness brands and sports nutrition businesses.</p>
+            </div>
         </div>
+
     </section>
 
     <!-- Why Choose Us -->
